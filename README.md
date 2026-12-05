@@ -7,9 +7,9 @@ Defensive cyber operations and operational technology (OT/ICS) security.
 
 ## About Me
 
-My path into cybersecurity started on the network side. I worked as a voice and network engineer in a National Guard network operations center, where keeping services running meant understanding how they could break or be abused. That pulled me toward defensive cyber operations, and I moved into a cyber analyst role with a Defensive Cyber Operations Element.
+I got into cybersecurity from the network side. I worked as a voice and network engineer in a National Guard NOC, and keeping things running meant learning how they break. That led me into defensive cyber operations and a cyber analyst role on a Defensive Cyber Operations Element.
 
-Along the way I got hooked on the operational technology side of the field: the industrial control systems and machinery that critical infrastructure actually runs on. That is where I focus today, protecting the systems where a security failure has real-world, physical consequences. This portfolio is my running record of the training, competitions, and projects that keep me sharp.
+Now I focus on operational technology (OT/ICS), the industrial control systems that critical infrastructure runs on. A security failure there has physical consequences. That is the part I care about. This repo is where I track my training, competitions, and projects.
 
 ## Focus Areas
 
@@ -21,11 +21,11 @@ Along the way I got hooked on the operational technology side of the field: the 
 
 ## National Cyber League (NCL), Fall 2026
 
-I competed in the NCL Fall 2026 season across the Practice, Individual, and Team games. NCL is a timed, scenario-based CTF that spans a wide range of real-world skill categories, and I worked challenges in Open Source Intelligence, Cryptography, Password Cracking, Log Analysis, Network Traffic Analysis, Reverse Engineering, Web Application Exploitation, Forensics, and Threat Hunting with YARA.
+I competed in the NCL Fall 2026 season across the Practice, Individual, and Team games. NCL is a timed CTF with challenges across a range of categories. I worked problems in OSINT, Cryptography, Password Cracking, Log Analysis, Network Traffic Analysis, Reverse Engineering, Web App Exploitation, Forensics, and Threat Hunting with YARA.
 
-What I took away from it was the value of a repeatable process under time pressure. The challenges that taught me the most were the hard, multi-step ones where no single trick solved it and I had to map the whole chain, collect what each stage needed, and adjust when a path did not pan out. My favorite was a hard privilege-escalation challenge that only fell once I stopped chasing the first credential I found and worked backward from the end goal. The competition also reinforced a basic discipline: take notes and screenshots as you go, because the environment closes when the event ends.
+The biggest takeaway was having a repeatable process under time pressure. The hard, multi-step challenges taught me the most. No single trick worked, so I had to map the whole chain, get what each stage needed, and change course when something did not pan out. My favorite was a hard privilege escalation challenge. It only fell after I stopped chasing the first credential I found and worked backward from the goal. One habit stuck: take notes and screenshots as you go, because the environment closes after the event.
 
-Per NCL policy, I keep detailed walkthroughs of NCL challenges private. The skills carry over to my coursework and OT work regardless.
+Per NCL policy, I keep detailed walkthroughs of the challenges private. The skills carry over to my coursework and OT work either way.
 
 ### Performance
 
@@ -63,4 +63,4 @@ Highlights from my NCL Fall 2026 competitive game score reports:
 
 ---
 
-*More writeups to come. NCL challenge solutions stay private per competition policy, but I plan to add full writeups from other CTFs using the same structured format.*
+*More writeups to come. I plan to add full writeups from other CTFs here.*
