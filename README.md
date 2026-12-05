@@ -29,20 +29,18 @@ Per NCL policy, I keep detailed walkthroughs of NCL challenges private. The skil
 
 ### Performance
 
-My score reports from the NCL Fall 2026 competitive games are included in this repository.
+Highlights from my NCL Fall 2026 competitive game score reports:
 
 **Individual Game** (Experienced Student Bracket, 407 players)
 
 - 121st place, 71st percentile
 - 1885 of 3000 points, 87.1% accuracy
 - Top categories: Password Cracking, Cryptography, Scanning and Reconnaissance
-- [Full Individual Scouting Report (PDF)](NCL-Fall-2026-Individual-Scouting-Report.pdf)
 
 **Team Game** (Experienced Student Bracket)
 
 - 70th place out of 290
 - 2485 of 3000 points, 90.5% completion, 76.4% accuracy
-- [Team Score Report (PDF)](NCL-Fall-2026-Team-Score-Report.pdf)
 
 ## Certifications
 
