@@ -27,12 +27,22 @@ What I took away from it was the value of a repeatable process under time pressu
 
 Per NCL policy, I keep detailed walkthroughs of NCL challenges private. The skills carry over to my coursework and OT work regardless.
 
-### Score Reports
+### Performance
 
-NCL publishes individual performance score reports that break down accuracy and speed by category. Mine are linked below (set to public share).
+My score reports from the NCL Fall 2026 competitive games are included in this repository.
 
-- NCL Individual Game score report: <!-- REPLACE with your public score report link -->
-- NCL Team Game score report: <!-- REPLACE with your public score report link (available about 2 weeks after the Team Game) -->
+**Individual Game** (Experienced Student Bracket, 407 players)
+
+- 121st place, 71st percentile
+- 1885 of 3000 points, 87.1% accuracy
+- Top categories: Password Cracking, Cryptography, Scanning and Reconnaissance
+- [Full Individual Scouting Report (PDF)](NCL-Fall-2026-Individual-Scouting-Report.pdf)
+
+**Team Game** (Experienced Student Bracket)
+
+- 70th place out of 290
+- 2485 of 3000 points, 90.5% completion, 76.4% accuracy
+- [Team Score Report (PDF)](NCL-Fall-2026-Team-Score-Report.pdf)
 
 ## Certifications
 
